@@ -1,0 +1,3 @@
+﻿  project.cpp
+C:\Users\HiTecH\Desktop\project\project\clsDblLinkedList.h(245,1): warning C4715: 'clsDblLinkedList<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >::GetItem': not all control paths return a value
+  project.vcxproj -> C:\Users\HiTecH\Desktop\project\x64\Debug\project.exe
